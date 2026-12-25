@@ -66,8 +66,13 @@ Deployed on Vercel. Add `GEMINI_API_KEY` under **Project Settings → Environmen
 
 ## Roadmap
 
-- [Something you plan to add]
-- [Something else]
+## Roadmap
+
+- [ ] User accounts and a saved wardrobe (database)
+- [ ] Photo upload with AI clothing recognition
+- [ ] Weekly outfit planner
+- [ ] Evaluation tests for recommendation quality
+- [ ] Automated tests and CI pipeline
 
 ## Author
 
