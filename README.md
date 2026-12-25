@@ -4,8 +4,7 @@
 
 **Live demo:** [PASTE YOUR VERCEL LINK, e.g. https://fashion-innovations.vercel.app]
 
-![Screenshot](<img width="1888" height="903" alt="image" src="https://github.com/user-attachments/assets/0b6a6d36-0fa2-48f5-b93b-ed624ab490ab" />
-)
+![Screenshot](https://github.com/user-attachments/assets/0b6a6d36-0fa2-48f5-b93b-ed624ab490ab)
 <!-- Add a screenshot to /public named screenshot.png, or change this path -->
 
 ## What it does
