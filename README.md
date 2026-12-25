@@ -2,7 +2,7 @@
 
 [ONE-LINE PITCH: e.g. "An AI fashion assistant that plans outfits around your wardrobe and the weather."]
 
-**Live demo:** [PASTE YOUR VERCEL LINK, e.g. https://fashion-innovations.vercel.app]
+**Live demo:** [fashion-innovations-8nz1c4g9j-mastersflash19s-projects.vercel.app]
 
 ![Screenshot](https://github.com/user-attachments/assets/0b6a6d36-0fa2-48f5-b93b-ed624ab490ab)
 <!-- Add a screenshot to /public named screenshot.png, or change this path -->
